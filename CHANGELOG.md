@@ -1,5 +1,12 @@
 # Change Log
 
+## [2.4.2](https://github.com/networknt/light-chaos-monkey/tree/2.4.2) (2026-12-11)
+
+**Commits:**
+
+- upgrade to version 2.4.2 before release in patch branch ([2e5c132](https://github.com/networknt/light-chaos-monkey/commit/2e5c13291414f26146abebc832189a9e84937a10)) (by Steve Hu)
+- upgrade jackson to 2.22.4 from 2.22.3 ([b1b2f84](https://github.com/networknt/light-chaos-monkey/commit/b1b2f842f0a2998e31046c16fb2af284e3588843)) (by Steve Hu)
+
 ## [2.4.1](https://github.com/networknt/light-chaos-monkey/tree/2.4.1) (2026-10-11)
 
 **Commits:**
