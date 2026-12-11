@@ -4,6 +4,7 @@
 
 **Commits:**
 
+- upgrade central-publishing to 0.12.0 from 0.11.0 ([f66948b](https://github.com/networknt/light-chaos-monkey/commit/f66948b41cbe686c9bc65584fea2cee66a7417fe)) (by Steve Hu)
 - upgrade to version 2.4.2 before release in patch branch ([2e5c132](https://github.com/networknt/light-chaos-monkey/commit/2e5c13291414f26146abebc832189a9e84937a10)) (by Steve Hu)
 - upgrade jackson to 2.22.4 from 2.22.3 ([b1b2f84](https://github.com/networknt/light-chaos-monkey/commit/b1b2f842f0a2998e31046c16fb2af284e3588843)) (by Steve Hu)
 
